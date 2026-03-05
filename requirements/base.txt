@@ -1,0 +1,3 @@
+# Dependencias base para todos los ambientes
+Flask==2.3.3
+python-dotenv==1.0.0
